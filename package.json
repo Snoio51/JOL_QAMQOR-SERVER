@@ -1,0 +1,13 @@
+{
+  "name": "qamqor-jol-server",
+  "version": "4.0.0",
+  "description": "Web server for Qamqor Jol 50+ social support assistant on Render",
+  "main": "server.js",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {}
+}
